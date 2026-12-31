@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Hello, World! Welcome to my Flask Application_1!"
+    return "Hello, World! Welcome to my Flask Application_2!"
 
 @app.route("/about")
 def about():
