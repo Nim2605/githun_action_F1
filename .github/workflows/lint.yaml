@@ -18,3 +18,6 @@ jobs:
     # This step will install the linting tool
       - name: Install linter
         run: pip install ruff
+    # Thid step will run the tinter
+      - name: Check for files for linting
+        run: ruff check .
