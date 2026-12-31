@@ -1,0 +1,17 @@
+# Workflow
+name: Hello
+
+# On tells when the workflow should run.
+on:
+  workflow_dispatch:
+
+#Jobs tells what the workflow should do 
+jobs:
+# Say hello is the first job 
+  say-hello:
+# Create an Ephemeral container with ubuntu running
+    runs-on: ubuntu-latest
+# That ephermal conatiner will ahve steps to execute, hence name those steps and run: run has the command
+    steps:
+      - name: Say hello to everyone
+        run: echo "Hello Dosto"
